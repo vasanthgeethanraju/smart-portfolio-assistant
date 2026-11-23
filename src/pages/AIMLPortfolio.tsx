@@ -13,6 +13,7 @@ import { portfolioArtifacts } from "@/content/portfolio-artifacts";
 import { ArtifactSection } from "@/components/portfolio/ArtifactSection";
 import { AILabArtifact } from "@/components/portfolio/AILabArtifact";
 import { AITrainingArtifact } from "@/components/portfolio/AITrainingArtifact";
+import { DataChallengeArtifact } from "@/components/portfolio/DataChallengeArtifact";
 import { PortfolioContents } from "@/components/portfolio/PortfolioContents";
 
 const AIMLPortfolio = () => {
@@ -261,6 +262,7 @@ const AIMLPortfolio = () => {
               </article>
               <AILabArtifact />
               <AITrainingArtifact />
+              <DataChallengeArtifact />
               <p className="text-sm text-foreground/70">
                 Explore how I apply my engineering skills in my{" "}
                 <Link to="/projects" className="text-accent underline underline-offset-4">personal projects</Link>.

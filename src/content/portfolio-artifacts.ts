@@ -54,4 +54,18 @@ export const portfolioArtifacts = [
     evidenceHref: "#artifact-3-actual-artifact",
     sections: sectionLabels.map(([id, label]) => ({ id: `artifact-3-${id}`, label: id === "description" ? "Description & Intended Audience" : label })),
   },
+  {
+    id: "artifact-4",
+    number: 4,
+    title: "Data Challenge Scenarios",
+    shortTitle: "Data Challenge Scenarios",
+    assignment: "4.3",
+    workshop: "4",
+    focus: "Responsible AI & data decisions",
+    summary: "Three decision-making scenarios exploring data quality, hiring fairness, and hospital privacy, with original reasoning, practice feedback, and validation takeaways.",
+    format: "Word document · 4 pages",
+    coverage: "Data quality, fairness, privacy & validation",
+    evidenceHref: "#artifact-4-actual-artifact",
+    sections: sectionLabels.map(([id, label]) => ({ id: `artifact-4-${id}`, label: id === "description" ? "Description & Intended Audience" : label })),
+  },
 ];
