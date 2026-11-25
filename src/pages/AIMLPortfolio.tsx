@@ -97,10 +97,13 @@ const AIMLPortfolio = () => {
                   <h2 id="target-audience-heading" className="text-xl font-bold mb-3">Target Audience</h2>
                   <p className="text-foreground/80 leading-relaxed">
                     This portfolio is designed for software engineers, AI/ML students,
-                    recruiters, and potential employers. Through my coursework and
-                    practical examples, I aim to demonstrate how AI/ML concepts can
-                    be applied to real-world problems while sharing insights that
-                    help others on their own AI learning journey.
+                    recruiters, and potential employers. Recruiters and employers
+                    can see how I apply AI concepts with an engineer's focus on
+                    testing, reliability, and responsible implementation. Software
+                    engineers and students can explore practical examples of AI/ML,
+                    from understanding its history to building AI assistants,
+                    evaluating model limitations, and addressing real-world data
+                    challenges.
                   </p>
                 </section>
               </Card>

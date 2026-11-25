@@ -4,6 +4,18 @@ import { Card } from "@/components/ui/card";
 import { portfolioArtifacts } from "@/content/portfolio-artifacts";
 import { cn } from "@/lib/utils";
 
+const overviewSections = [
+  ["professional-bio", "Professional Bio"],
+  ["personal-value", "Personal Value Proposition"],
+  ["target-audience", "Target Audience"],
+  ["coursework", "All Artifacts"],
+] as const;
+
+const trackedSectionIds = [
+  ...overviewSections.map(([id]) => id),
+  ...portfolioArtifacts.map((artifact) => artifact.id),
+];
+
 export function PortfolioContents() {
   const [activeId, setActiveId] = useState(portfolioArtifacts[0].id);
   const active = portfolioArtifacts.find((artifact) => artifact.id === activeId) ?? portfolioArtifacts[0];
@@ -12,9 +24,9 @@ export function PortfolioContents() {
     let frame: number | undefined;
     const update = () => {
       let current = portfolioArtifacts[0].id;
-      for (const artifact of portfolioArtifacts) {
-        const element = document.getElementById(artifact.id);
-        if (element && element.getBoundingClientRect().top <= 140) current = artifact.id;
+      for (const id of trackedSectionIds) {
+        const element = document.getElementById(id);
+        if (element && element.getBoundingClientRect().top <= 140) current = id;
       }
       setActiveId(current);
     };
@@ -36,9 +48,13 @@ export function PortfolioContents() {
         <nav aria-label="On this page">
           <h2 className="font-semibold mb-3">On This Page</h2>
           <ul className="space-y-1 mb-4">
-            {[["professional-bio", "Professional Bio"], ["personal-value", "Personal Value Proposition"], ["coursework", "All Artifacts"]].map(([id, label]) => (
+            {overviewSections.map(([id, label]) => (
               <li key={id}>
-                <a href={`#${id}`} className="block rounded-md px-3 py-2 text-sm text-foreground/75 hover:text-foreground hover:bg-secondary transition-colors">{label}</a>
+                <a
+                  href={`#${id}`}
+                  aria-current={id === activeId ? "location" : undefined}
+                  className={cn("block rounded-md px-3 py-2 text-sm transition-colors", id === activeId ? "bg-accent/10 text-accent font-medium" : "text-foreground/75 hover:text-foreground hover:bg-secondary")}
+                >{label}</a>
               </li>
             ))}
           </ul>
@@ -53,7 +69,7 @@ export function PortfolioContents() {
                   <span className="block">Artifact {artifact.number}</span>
                   <span className="block mt-0.5 text-xs font-normal text-foreground/65">{artifact.shortTitle}</span>
                 </a>
-                {artifact.id === activeId && (
+                {artifact.id === active.id && (
                   <ul className="ml-3 mt-2 border-l border-border pl-2 space-y-0.5">
                     {artifact.sections.map((section) => (
                       <li key={section.id}>
