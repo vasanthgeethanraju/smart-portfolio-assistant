@@ -2,7 +2,7 @@
 // Keep Artifact 1's original section IDs so previously shared links still work.
 const sectionLabels = [
   ["introduction", "Introduction"],
-  ["description", "Description & Audience"],
+  ["description", "Description"],
   ["objective", "Objective"],
   ["process", "Process"],
   ["tools", "Tools and Technologies"],
@@ -52,7 +52,7 @@ export const portfolioArtifacts = [
     format: "Word document · 3 pages",
     coverage: "Training sources, hallucinations & task suitability",
     evidenceHref: "#artifact-3-actual-artifact",
-    sections: sectionLabels.map(([id, label]) => ({ id: `artifact-3-${id}`, label: id === "description" ? "Description & Intended Audience" : label })),
+    sections: sectionLabels.map(([id, label]) => ({ id: `artifact-3-${id}`, label })),
   },
   {
     id: "artifact-4",
@@ -66,6 +66,6 @@ export const portfolioArtifacts = [
     format: "Word document · 4 pages",
     coverage: "Data quality, fairness, privacy & validation",
     evidenceHref: "#artifact-4-actual-artifact",
-    sections: sectionLabels.map(([id, label]) => ({ id: `artifact-4-${id}`, label: id === "description" ? "Description & Intended Audience" : label })),
+    sections: sectionLabels.map(([id, label]) => ({ id: `artifact-4-${id}`, label })),
   },
 ];

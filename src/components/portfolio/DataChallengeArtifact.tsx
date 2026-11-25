@@ -40,7 +40,7 @@ export function DataChallengeArtifact() {
             </p>
           </ArtifactSection>
 
-          <ArtifactSection id="artifact-4-description" title="Description and Intended Audience" icon={<FileText className="h-5 w-5" />}>
+          <ArtifactSection id="artifact-4-description" title="Description" icon={<FileText className="h-5 w-5" />}>
             <p>
               The ChatGPT exercise covered preparing a customer-review dataset,
               evaluating fairness in AI-assisted hiring, and protecting patient
@@ -167,13 +167,17 @@ export function DataChallengeArtifact() {
           </ArtifactSection>
 
           <ArtifactSection id="artifact-4-references" title="References" icon={<BookOpen className="h-5 w-5" />}>
-            <p>
-              Source material: Professor-provided Data Challenge Scenarios exercise,
-              Assignment 4.3, AIML-500: Machine Learning Fundamentals, Indiana Wesleyan
-              University. The original Word document contains the AI-generated
-              practice summary and my personal reflection. No external research
-              sources were cited.
-            </p>
+            <ul className="space-y-3 list-disc pl-5 break-words text-sm">
+              {artifact.references.map((reference) => (
+                <li key={reference.citation}>
+                  {reference.href ? (
+                    <a href={reference.href} target="_blank" rel="noopener noreferrer" className="text-accent underline underline-offset-4 hover:opacity-80">
+                      {reference.citation}<span className="sr-only"> (opens in a new tab)</span>
+                    </a>
+                  ) : reference.citation}
+                </li>
+              ))}
+            </ul>
           </ArtifactSection>
 
           <ArtifactSection id="artifact-4-actual-artifact" title="The Actual Artifact" icon={<FileText className="h-5 w-5" />}>

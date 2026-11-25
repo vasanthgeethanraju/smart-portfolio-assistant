@@ -84,12 +84,23 @@ const AIMLPortfolio = () => {
                 <section id="personal-value" aria-labelledby="personal-value-heading" className="scroll-mt-24 mt-7 pt-7 border-t border-border">
                   <h2 id="personal-value-heading" className="text-xl font-bold mb-3">Personal Value Proposition</h2>
                   <p className="text-foreground/80 leading-relaxed">
-                    I bring practical software engineering experience and a growing
-                    understanding of AI and machine learning. I’m interested in the
-                    work that connects the two: turning an idea into a useful application,
-                    testing whether it solves the problem, and improving its reliability.
-                    My goal is to use that foundation to build thoughtful AI-powered
-                    tools and continue growing as an engineer.
+                    I combine my professional experience in full-stack development
+                    and software automation with my growing knowledge of AI and
+                    machine learning. My engineering background helps me approach
+                    AI challenges with a focus on reliability, testing, and practical
+                    implementation. My goal is to build responsible and useful AI
+                    solutions while growing into a technical
+                    leader who helps others adopt AI effectively.
+                  </p>
+                </section>
+                <section id="target-audience" aria-labelledby="target-audience-heading" className="scroll-mt-24 mt-7 pt-7 border-t border-border">
+                  <h2 id="target-audience-heading" className="text-xl font-bold mb-3">Target Audience</h2>
+                  <p className="text-foreground/80 leading-relaxed">
+                    This portfolio is designed for software engineers, AI/ML students,
+                    recruiters, and potential employers. Through my coursework and
+                    practical examples, I aim to demonstrate how AI/ML concepts can
+                    be applied to real-world problems while sharing insights that
+                    help others on their own AI learning journey.
                   </p>
                 </section>
               </Card>

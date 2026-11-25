@@ -9,6 +9,17 @@ export const dataChallengeArtifact = {
     filename: "Raju_Vasanth_Geethan_4.3_Data_Challenge_Scenarios.docx",
   },
   tools: ["ChatGPT", "Microsoft Word"],
+  // Prompt authorship and publication date are not established by the report.
+  references: [
+    {
+      citation: "Data challenge scenarios [Course assignment prompt for Assignment 4.3]. (n.d.). AIML-500: Machine Learning Fundamentals, Indiana Wesleyan University.",
+      href: null,
+    },
+    {
+      citation: "OpenAI. (n.d.). ChatGPT [Large language model].",
+      href: "https://chatgpt.com/",
+    },
+  ],
   scenarios: [
     {
       number: "01",

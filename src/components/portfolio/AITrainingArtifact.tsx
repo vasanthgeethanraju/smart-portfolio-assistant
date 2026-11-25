@@ -40,7 +40,7 @@ export function AITrainingArtifact() {
             </p>
           </ArtifactSection>
 
-          <ArtifactSection id="artifact-3-description" title="Description and Intended Audience" icon={<FileText className="h-5 w-5" />}>
+          <ArtifactSection id="artifact-3-description" title="Description" icon={<FileText className="h-5 w-5" />}>
             <p>
               My original three-page Word report documents the completed ChatGPT
               interaction for AIML-500 Machine Learning Fundamentals, Workshop 3,
@@ -143,13 +143,17 @@ export function AITrainingArtifact() {
           </ArtifactSection>
 
           <ArtifactSection id="artifact-3-references" title="References" icon={<BookOpen className="h-5 w-5" />}>
-            <p>
-              Source material: my professor’s Professor Predict prompt, which I
-              entered into ChatGPT for Assignment 3.3. My original Word report
-              documents ChatGPT’s personalized completion summary and my own
-              reflection. The report does not cite external research sources or
-              include a separate bibliography.
-            </p>
+            <ul className="space-y-3 list-disc pl-5 break-words text-sm">
+              {artifact.references.map((reference) => (
+                <li key={reference.citation}>
+                  {reference.href ? (
+                    <a href={reference.href} target="_blank" rel="noopener noreferrer" className="text-accent underline underline-offset-4 hover:opacity-80">
+                      {reference.citation}<span className="sr-only"> (opens in a new tab)</span>
+                    </a>
+                  ) : reference.citation}
+                </li>
+              ))}
+            </ul>
           </ArtifactSection>
 
           <ArtifactSection id="artifact-3-actual-artifact" title="The Actual Artifact" icon={<FileText className="h-5 w-5" />}>
