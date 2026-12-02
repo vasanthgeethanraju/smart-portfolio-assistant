@@ -1,5 +1,6 @@
-import { ArrowUpRight, BookOpen, Bot, CheckCircle2, Download, FileText, FlaskConical, ListChecks, Maximize2, Target, Wrench } from "lucide-react";
+import { ArrowUpRight, BookOpen, Bot, Download, FileText, FlaskConical, ListChecks, Maximize2, Target, Wrench } from "lucide-react";
 import { ArtifactSection } from "./ArtifactSection";
+import { ArtifactLearning } from "./ArtifactLearning";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
@@ -31,47 +32,34 @@ export function AILabArtifact() {
         <div className="p-6 sm:p-8">
           <ArtifactSection id="artifact-2-introduction" title="Introduction" icon={<BookOpen className="h-5 w-5" />}>
             <p>
-              This AI Lab gave me hands-on experience with AI writing, research, and
-              chatbot tools. I used a familiar problem from our FC Barcelona supporters
-              club in San Francisco: making match-day announcements friendlier and
-              helping members find clear watch-party information.
-            </p>
-            <p>
-              Created for AIML-500: Machine Learning Fundamentals, this artifact
-              complements my historical timeline by showing how I apply AI tools,
-              evaluate their responses, and improve a prototype through testing.
+              I explored AI writing and research tools, then built a chatbot
+              prototype for our FC Barcelona supporters club in San Francisco.
+              I focused on friendly match-day announcements and clear watch-party information.
             </p>
           </ArtifactSection>
 
           <ArtifactSection id="artifact-2-description" title="Description" icon={<FileText className="h-5 w-5" />}>
             <p>
-              The Word document records three AI experiments, the five design-thinking
-              phases, chatbot planning, tool selection, development, testing, privacy
-              considerations, and my conclusions. It includes 21 figures documenting
-              the experiments, configuration, and chatbot responses.
+              My Word report includes three AI experiments, five design-thinking
+              phases, chatbot development, testing, and privacy considerations,
+              supported by 21 figures.
             </p>
             <p>
-              My FC Barcelona Fan Assistant prototype uses Chatbase to draft WhatsApp
-              announcements and answer questions about venues, kickoff times, and +1
-              guests using organizer-provided information. All match details used in
-              the lab are fictional test data.
+              The Chatbase prototype drafts WhatsApp announcements and answers
+              venue, kickoff, and +1 guest questions using organizer-provided
+              information. All match details are fictional test data.
             </p>
             <p>
               <strong className="text-foreground">Intended audience:</strong>{" "}
-              Fellow AI/ML students, software engineers, and community organizers.
-              The portfolio summary explains the problem and results in plain language;
-              the original document provides the detailed prompts, screenshots, and
-              development record.
+              AI/ML students, software engineers, and community organizers.
             </p>
           </ArtifactSection>
 
           <ArtifactSection id="artifact-2-objective" title="Objective" icon={<Target className="h-5 w-5" />}>
             <p>
-              My goal was to compare how AI tools support writing and research, then
-              use design thinking to build a focused assistant for a real communication
-              need. I wanted it to give clear, friendly answers, use the supplied event
-              information, ask for missing details, and produce drafts for organizer
-              approval.
+              My goal was to compare AI tools and build an assistant that uses
+              supplied event details, asks for missing information, and prepares
+              friendly drafts for organizer approval.
             </p>
           </ArtifactSection>
 
@@ -85,11 +73,15 @@ export function AILabArtifact() {
               ))}
             </ol>
 
-            <div className="pt-4">
-              <h4 className="font-semibold text-foreground mb-3">Testing and Improvements</h4>
+            <section id="artifact-2-testing" aria-labelledby="artifact-2-testing-heading" className="scroll-mt-24 pt-4">
+              <h4 id="artifact-2-testing-heading" className="font-semibold text-foreground mb-3">Testing and Improvements</h4>
+              <p className="mb-4">
+                I revised the instructions to improve a formal tone and remove
+                emojis after the required closing phrase. Retesting the original
+                prompt produced an announcement ending with "Visca Barça!" as intended.
+              </p>
               <p className="text-sm mb-4">
-                Six recorded checks, including a retest after changing the instructions.
-                These are qualitative observations from fictional scenarios.
+                Six qualitative checks using fictional scenarios, including the retest.
               </p>
               <div className="space-y-3">
                 {lab.tests.map((test) => (
@@ -102,7 +94,20 @@ export function AILabArtifact() {
                   </div>
                 ))}
               </div>
-            </div>
+              <p className="mt-4 text-sm">
+                The guest-policy and unconfirmed-watch-party tests passed: the
+                assistant used supplied policies and acknowledged missing details.
+                In the separate ChatGPT experiment, one of three responses used
+                five emojis despite a limit of three.
+              </p>
+              <div className="mt-4 rounded-lg border border-border bg-secondary/30 p-4">
+                <h5 className="font-semibold text-foreground mb-2">Future Improvement</h5>
+                <p className="text-sm">
+                  Based on peer feedback, I plan to test the chatbot with actual
+                  supporters-club organizers using realistic match-day questions.
+                </p>
+              </div>
+            </section>
           </ArtifactSection>
 
           <ArtifactSection id="artifact-2-tools" title="Tools and Technologies Used" icon={<Wrench className="h-5 w-5" />}>
@@ -110,10 +115,9 @@ export function AILabArtifact() {
               {lab.tools.map((tool) => <Badge key={tool} variant="secondary">{tool}</Badge>)}
             </div>
             <p>
-              I used ChatGPT for repeated-prompt comparisons and documentation support,
-              Writing Assistant by Mohammed for message refinement, STORM for
-              multi-perspective research, and Chatbase to configure and test the
-              assistant. I also explored Poe before choosing Chatbase.
+              I used ChatGPT for comparisons and documentation support, Writing
+              Assistant by Mohammed for message refinement, STORM for research,
+              and Chatbase for the prototype. I explored Poe before choosing Chatbase.
             </p>
           </ArtifactSection>
 
@@ -121,31 +125,15 @@ export function AILabArtifact() {
             <div>
               <h4 className="font-semibold text-foreground mb-1">Unique Value</h4>
               <p>
-                This lab connects my experience in a supporters club to a documented
-                AI prototype. It shows the decisions behind the assistant, the problems
-                I observed, and the instruction change that improved a recorded
-                response. The screenshots make that development process tangible.
+                I turned a supporters-club communication need into a prototype
+                with recorded tests, instruction changes, and screenshot evidence.
               </p>
             </div>
             <div>
               <h4 className="font-semibold text-foreground mb-1">Relevance</h4>
               <p>
-                The work demonstrates foundational skills in prompt design,
-                user-centered problem definition, knowledge-source configuration,
-                qualitative evaluation, and responsible use of AI. For software
-                engineering, it reinforces the need to test specific requirements
-                and review generated outputs before using them.
-              </p>
-            </div>
-            <div className="rounded-lg border border-border bg-secondary/30 p-4 text-sm">
-              <h4 className="flex items-center gap-2 font-semibold text-foreground mb-2">
-                <CheckCircle2 aria-hidden="true" className="h-4 w-4 shrink-0 text-accent" />
-                What I learned
-              </h4>
-              <p>
-                Clear prompts still need checking: one repeated ChatGPT response used
-                five emojis despite a three-emoji limit. In the Chatbase prototype,
-                revising the instructions fixed the recorded closing-phrase issue.
+                This work connects prompt design, user needs, and knowledge-source
+                configuration to practical software testing and human review.
               </p>
             </div>
           </ArtifactSection>
@@ -163,6 +151,7 @@ export function AILabArtifact() {
             </ul>
           </ArtifactSection>
 
+          <ArtifactLearning artifactNumber={2} />
           <ArtifactSection id="artifact-2-actual-artifact" title="The Actual Artifact" icon={<FlaskConical className="h-5 w-5" />}>
             <div className="rounded-lg border border-border bg-secondary/30 p-5 sm:p-6">
               <div className="flex items-start gap-3">
@@ -173,8 +162,7 @@ export function AILabArtifact() {
                 </div>
               </div>
               <p className="mt-4 text-sm">
-                Download the full lab for the prompts, tool comparisons, design-thinking
-                process, chatbot setup, test results, reflections, and references.
+                The full lab preserves the prompts, setup, tests, reflections, and references.
               </p>
               <Button asChild className="mt-4 h-auto min-h-10 max-w-full whitespace-normal bg-accent py-3 text-left text-accent-foreground hover:bg-accent/90 focus-visible:ring-accent">
                 <a href={lab.document.href} download={lab.document.filename}>
@@ -218,9 +206,8 @@ export function AILabArtifact() {
               <div>
                 <h4 className="font-semibold text-foreground">FC Barcelona Fan Assistant demo</h4>
                 <p className="mt-1 text-sm">
-                  Uses fictional event details for this lab. The Chatbase preview is
-                  hosted separately; the original document and screenshots above
-                  preserve the recorded results.
+                  The externally hosted preview uses fictional event details.
+                  Recorded results remain in the report and screenshots above.
                 </p>
                 <a href={lab.demoHref} target="_blank" rel="noopener noreferrer" className="mt-3 inline-flex items-center gap-2 text-sm font-medium text-accent underline-offset-4 hover:underline">
                   Open Chatbase demo <ArrowUpRight aria-hidden="true" className="h-4 w-4" />

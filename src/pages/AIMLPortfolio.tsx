@@ -11,9 +11,11 @@ import { Card } from "@/components/ui/card";
 import { timelineArtifact } from "@/content/ai-ml-portfolio";
 import { portfolioArtifacts } from "@/content/portfolio-artifacts";
 import { ArtifactSection } from "@/components/portfolio/ArtifactSection";
+import { ArtifactLearning } from "@/components/portfolio/ArtifactLearning";
 import { AILabArtifact } from "@/components/portfolio/AILabArtifact";
 import { AITrainingArtifact } from "@/components/portfolio/AITrainingArtifact";
 import { DataChallengeArtifact } from "@/components/portfolio/DataChallengeArtifact";
+import { ModelValidationArtifact } from "@/components/portfolio/ModelValidationArtifact";
 import { PortfolioContents } from "@/components/portfolio/PortfolioContents";
 
 const AIMLPortfolio = () => {
@@ -150,38 +152,29 @@ const AIMLPortfolio = () => {
                   <div className="p-6 sm:p-8">
                     <ArtifactSection id="introduction" title="Introduction" icon={<BookOpen className="h-5 w-5" />}>
                       <p>
-                        Understanding where AI came from helps me put today’s tools in
-                        context. This artifact is a 13-slide timeline of the evolution of
-                        artificial intelligence and machine learning, created for my
-                        graduate coursework at Indiana Wesleyan University.
+                        I created a 13-slide AI and ML timeline for my graduate
+                        coursework at Indiana Wesleyan University.
                       </p>
                     </ArtifactSection>
 
                     <ArtifactSection id="description" title="Description" icon={<FileSliders className="h-5 w-5" />}>
                       <p>
-                        My presentation, “The Evolution of Artificial Intelligence:
-                        From Early Research to Modern AI Systems,” covers 1950–2026.
-                        It follows Turing’s Imitation Game, the Dartmouth conference,
-                        early neural networks, AI winters, expert systems, Deep Blue,
-                        Watson, AlexNet, AlphaGo, Transformers, and generative AI.
-                        It also examines key organizations, applications across
-                        industries, and the continuing importance of human oversight.
+                        My presentation covers 1950–2026, from Turing’s Imitation
+                        Game and early neural networks to deep learning, Transformers,
+                        and generative AI. It connects key milestones with industry
+                        applications and human oversight.
                       </p>
                       <p>
                         <strong className="text-foreground">Intended audience:</strong>{" "}
-                        Fellow students, early-career software engineers, and readers
-                        who want an approachable introduction to AI and ML history.
-                        The timeline format makes the sequence easier to follow without
-                        requiring a technical background.
+                        Students, early-career software engineers, and readers seeking
+                        an introduction to AI and ML history without a technical background.
                       </p>
                     </ArtifactSection>
 
                     <ArtifactSection id="objective" title="Objective" icon={<Target className="h-5 w-5" />}>
                       <p>
-                        My objective is to build a historical foundation for my AI and
-                        ML studies. Organizing developments over time helps me connect
-                        earlier ideas to current applications and communicate that
-                        understanding in a concise, visual format.
+                        My goal was to connect foundational AI ideas to current
+                        applications and explain their development visually.
                       </p>
                     </ArtifactSection>
 
@@ -192,12 +185,11 @@ const AIMLPortfolio = () => {
                     </ArtifactSection>
 
                     <ArtifactSection id="tools" title="Tools and Technologies Used" icon={<Wrench className="h-5 w-5" />}>
-                      <Badge variant="secondary">Microsoft PowerPoint</Badge>
+                      <div className="flex flex-wrap gap-2"><Badge variant="secondary">Microsoft PowerPoint</Badge></div>
                       <p>
-                        Microsoft PowerPoint was used to organize the timeline,
-                        milestone explanations, visuals, and references into a
-                        13-slide presentation. The research sources and image credits
-                        are listed below and in the original slides.
+                        I used Microsoft PowerPoint to organize the milestones,
+                        visuals, and sources. Research references and image credits
+                        remain in the original slides and below.
                       </p>
                     </ArtifactSection>
 
@@ -206,21 +198,15 @@ const AIMLPortfolio = () => {
                         <div>
                           <h4 className="font-semibold text-foreground mb-1">Unique Value</h4>
                           <p>
-                            This artifact pairs a visual historical overview with
-                            explanations of individual milestones, key contributors,
-                            and applications in healthcare, software development,
-                            business, and education. It connects my study of AI history
-                            with my perspective as a software engineer.
+                            I connect AI milestones and contributors to applications
+                            in healthcare, software, business, and education.
                           </p>
                         </div>
                         <div>
                           <h4 className="font-semibold text-foreground mb-1">Relevance</h4>
                           <p>
-                            Historical context supports my graduate learning by helping
-                            me ask better questions about current AI capabilities and
-                            limitations. For fellow learners, the presentation offers
-                            an accessible starting point before exploring individual
-                            methods and applications in greater depth.
+                            This historical foundation helps me assess current tools
+                            and gives fellow learners a starting point for deeper study.
                           </p>
                         </div>
                       </div>
@@ -246,6 +232,7 @@ const AIMLPortfolio = () => {
                       ))}
                     </ArtifactSection>
 
+                    <ArtifactLearning artifactNumber={1} />
                     <ArtifactSection id="actual-artifact" title="The Actual Artifact" icon={<FileSliders className="h-5 w-5" />}>
                       <p>
                         My completed Assignment 1.3 presentation for AIML-500:
@@ -261,7 +248,7 @@ const AIMLPortfolio = () => {
                           className="w-full h-auto"
                         />
                         <figcaption className="border-t border-border px-4 py-3 text-sm text-foreground/70">
-                          “AI History at a Glance” — overview from slide 2 of my original presentation.
+                          “AI History at a Glance”: overview from slide 2 of my original presentation.
                         </figcaption>
                       </figure>
                       <p className="text-sm">13 slides · PowerPoint (.pptx) · 14.7 MB</p>
@@ -277,6 +264,7 @@ const AIMLPortfolio = () => {
               <AILabArtifact />
               <AITrainingArtifact />
               <DataChallengeArtifact />
+              <ModelValidationArtifact />
               <p className="text-sm text-foreground/70">
                 Explore how I apply my engineering skills in my{" "}
                 <Link to="/projects" className="text-accent underline underline-offset-4">personal projects</Link>.

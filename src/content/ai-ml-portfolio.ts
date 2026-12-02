@@ -22,10 +22,10 @@ export const timelineArtifact: {
     "filename": "Raju_VasanthGeethan_1.3_AI_ML_Timelines.pptx"
   },
   "process": [
-    "Built the historical overview around the sources cited in the presentation: IBM’s history of AI, Stanford’s 2026 AI Index Report, the Transformer paper, OpenAI’s ChatGPT announcement, and the 2024 Nobel Prize in Chemistry announcement.",
-    "Organized the timeline into periods, from the birth of AI and the AI winters to expert systems, deep learning, generative AI, and AI in everyday work.",
-    "Presented each milestone with a date and a short explanation, supported by an at-a-glance timeline and slides on key organizations and industry applications.",
-    "Concluded with lessons about computing resources, realistic expectations, and human oversight, and included separate research references and image credits."
+    "I built the overview from the sources cited in the presentation.",
+    "I organized milestones chronologically, including AI winters, expert systems, deep learning, and generative AI.",
+    "I added dates, short explanations, an overview timeline, and examples of organizations and applications.",
+    "I concluded with computing limits and human oversight, then included research references and image credits."
   ],
   "references": [
     {

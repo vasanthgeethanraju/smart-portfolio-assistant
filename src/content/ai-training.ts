@@ -29,8 +29,8 @@ export const aiTrainingArtifact = {
     {
       number: "02",
       title: "Understanding hallucinations",
-      description: "In the second stage of the ChatGPT interaction, I explored hallucinations and why models can generate convincing, confident-looking responses that are incorrect instead of admitting uncertainty.",
-      insight: "A plausible response still needs an accuracy check.",
+      description: "I explored why models can generate confident but incorrect responses instead of admitting uncertainty.",
+      insight: "Confidence in wording is not evidence of accuracy.",
     },
     {
       number: "03",
@@ -41,7 +41,7 @@ export const aiTrainingArtifact = {
     {
       number: "04",
       title: "Good Fit vs. Danger Zone",
-      description: "I applied lessons from the previous stages to evaluate Good Fit versus Danger Zone tasks, including cover-letter writing and exact multiplication. I considered whether live information, calculators, or external tools were available and how reliable information could change a task’s suitability.",
+      description: "I applied earlier lessons to cover-letter writing and exact multiplication, considering access to live information, calculators, and external tools.",
       insight: "Assess the task, available tools, and ability to verify.",
     },
   ],

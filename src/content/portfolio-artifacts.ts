@@ -8,6 +8,7 @@ const sectionLabels = [
   ["tools", "Tools and Technologies"],
   ["value-proposition", "Value Proposition"],
   ["references", "References"],
+  ["what-i-learned", "What I Learned"],
   ["actual-artifact", "The Actual Artifact"],
 ] as const;
 
@@ -24,7 +25,7 @@ export const portfolioArtifacts = [
     format: "PowerPoint · 13 slides",
     coverage: "1950–2026",
     evidenceHref: "#actual-artifact",
-    sections: sectionLabels.map(([id, label]) => ({ id, label })),
+    sections: sectionLabels.map(([id, label]) => ({ id: id === "what-i-learned" ? "artifact-1-what-i-learned" : id, label })),
   },
   {
     id: "artifact-2",
@@ -38,7 +39,10 @@ export const portfolioArtifacts = [
     format: "Word document · chatbot prototype",
     coverage: "Experiments, design thinking & testing",
     evidenceHref: "#artifact-2-actual-artifact",
-    sections: sectionLabels.map(([id, label]) => ({ id: `artifact-2-${id}`, label })),
+    sections: sectionLabels.flatMap(([id, label]) => {
+      const section = { id: `artifact-2-${id}`, label };
+      return id === "process" ? [section, { id: "artifact-2-testing", label: "Testing and Improvements" }] : [section];
+    }),
   },
   {
     id: "artifact-3",
@@ -67,5 +71,31 @@ export const portfolioArtifacts = [
     coverage: "Data quality, fairness, privacy & validation",
     evidenceHref: "#artifact-4-actual-artifact",
     sections: sectionLabels.map(([id, label]) => ({ id: `artifact-4-${id}`, label })),
+  },
+  {
+    id: "artifact-5",
+    number: 5,
+    title: "Model Validation and Verification",
+    shortTitle: "Model Validation and Verification",
+    assignment: "5.3",
+    workshop: "5",
+    focus: "Validation review & responsible evaluation",
+    summary: "A retrospective review of a co-authored skin-disease classification project, connecting saved model outputs to validation gaps, limitations, and proposed improvements.",
+    format: "Word document · 7 pages",
+    coverage: "Historical results, validation gaps & recommendations",
+    evidenceHref: "#artifact-5-actual-artifact",
+    sections: [
+      ["introduction", "Introduction"],
+      ["description", "Description"],
+      ["objective", "Objective"],
+      ["process", "Process"],
+      ["findings", "Key Findings"],
+      ["limitations", "Challenges and Limitations"],
+      ["tools", "Tools and Technologies"],
+      ["value-proposition", "Value Proposition"],
+      ["references", "References"],
+      ["what-i-learned", "What I Learned"],
+      ["actual-artifact", "The Actual Artifact"],
+    ].map(([id, label]) => ({ id: `artifact-5-${id}`, label })),
   },
 ];

@@ -11,23 +11,23 @@ export const aiLabArtifact = {
   process: [
     {
       title: "Compare and refine AI-generated writing",
-      description: "I tested the same WhatsApp announcement prompt in three separate ChatGPT conversations and compared accuracy, clarity, tone, formatting, and instruction following. I then used the Writing Assistant custom GPT by Mohammed to refine the tone, length, and emoji use and explore a last-minute venue change.",
+      description: "I compared the same announcement prompt in three ChatGPT conversations, then used Writing Assistant by Mohammed to refine tone, length, emojis, and a venue-change message.",
     },
     {
       title: "Research the community use case",
-      description: "I used STORM to explore AI-supported communication and event planning for sports fan communities. I reviewed its event-planner, fan-community-organizer, and AI-researcher perspectives, while noting that some examples needed stronger evidence.",
+      description: "I used STORM to explore fan-community communication from event-planning, organizer, and AI-research perspectives. Some examples needed stronger evidence.",
     },
     {
       title: "Apply design thinking",
-      description: "I worked through empathy, define, ideate, prototype, and test. My experience in the supporters club helped identify recurring questions about venues, event confirmation, and +1 guests, along with the need for announcements that sound natural.",
+      description: "I used empathy, define, ideate, prototype, and test to address recurring club questions about venues, confirmations, and +1 guests.",
     },
     {
       title: "Build a focused Chatbase prototype",
-      description: "After considering Poe, I selected Chatbase and configured the assistant’s instructions, welcome message, and fictional event knowledge source. The instructions required clear answers, clarification when details were missing, and organizer approval before announcements were published.",
+      description: "I chose Chatbase over Poe and configured instructions, a welcome message, and fictional event data, requiring clarification of missing details and organizer approval.",
     },
     {
       title: "Test, change the instructions, and retest",
-      description: "I tested announcements, guest availability, missing event information, and venue changes. When an announcement sounded too formal and placed emojis after the required closing phrase, I changed the instructions and reran the original prompt. The recorded retest ended with “Visca Barça!” as intended.",
+      description: "I checked announcements, guests, missing information, and venue changes, then revised the instructions and repeated the original prompt as documented below.",
     },
   ],
   tests: [

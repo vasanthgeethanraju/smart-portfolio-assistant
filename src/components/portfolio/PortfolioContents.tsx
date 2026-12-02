@@ -18,7 +18,8 @@ const trackedSectionIds = [
 
 export function PortfolioContents() {
   const [activeId, setActiveId] = useState(portfolioArtifacts[0].id);
-  const active = portfolioArtifacts.find((artifact) => artifact.id === activeId) ?? portfolioArtifacts[0];
+  const active = portfolioArtifacts.find((artifact) => artifact.id === activeId)
+    ?? portfolioArtifacts[0];
 
   useEffect(() => {
     let frame: number | undefined;

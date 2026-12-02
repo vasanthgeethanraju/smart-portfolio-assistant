@@ -1,5 +1,6 @@
 import { BookOpen, CheckCircle2, Database, Download, FileText, ListChecks, Scale, ShieldCheck, Target, Wrench } from "lucide-react";
 import { ArtifactSection } from "./ArtifactSection";
+import { ArtifactLearning } from "./ArtifactLearning";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
@@ -32,51 +33,38 @@ export function DataChallengeArtifact() {
         <div className="p-6 sm:p-8">
           <ArtifactSection id="artifact-4-introduction" title="Introduction" icon={<BookOpen className="h-5 w-5" />}>
             <p>
-              For Assignment 4.3, I entered my professor's Data Challenge Scenarios
-              prompt into ChatGPT. ChatGPT acted as an interactive instructor and
-              guided me through three scenarios involving data quality, fairness,
-              and privacy. I had to explain my decisions, respond to challenges,
-              and consider the consequences of different AI/ML approaches.
+              I entered my professor's Data Challenge Scenarios prompt into
+              ChatGPT and worked through three scenarios, explaining my decisions
+              and reconsidering them as new challenges emerged.
             </p>
           </ArtifactSection>
 
           <ArtifactSection id="artifact-4-description" title="Description" icon={<FileText className="h-5 w-5" />}>
             <p>
-              The ChatGPT exercise covered preparing a customer-review dataset,
-              evaluating fairness in AI-assisted hiring, and protecting patient
-              information while collaborating across hospitals. These were
-              conceptual decisions in an interactive exercise.
+              I considered customer-review data cleaning, hiring fairness, and
+              hospital collaboration. These were conceptual decisions, not
+              implemented models or privacy controls.
             </p>
             <p>
-              My original four-page Word document for AIML-500 Machine Learning
-              Fundamentals, Workshop 4, Assignment 4.3, contains the AI-generated
-              practice summary and my personal reflection, rather than a complete
-              conversation transcript.
+              My four-page Word report contains the AI-generated practice summary
+              and my personal reflection, rather than a full conversation transcript.
             </p>
             <p>
               <strong className="text-foreground">Intended audience:</strong>{" "}
-              AI/ML students, software engineers, and people interested in
-              responsible AI. The scenario summaries explain my approach and
-              learning, with the original coursework available for download.
+              AI/ML students, software engineers, and people interested in responsible AI.
             </p>
           </ArtifactSection>
 
           <ArtifactSection id="artifact-4-objective" title="Objective" icon={<Target className="h-5 w-5" />}>
             <p>
-              Understand how data quality, privacy, security, model reliability,
-              fairness, and governance influence real-world AI/ML decisions.
-              The exercise challenged me to consider representation, false rejections,
-              and potential harm alongside overall accuracy, and to connect deployment
-              decisions to investigation and validation.
+              My goal was to weigh data quality, privacy, security, reliability,
+              fairness, and governance when deciding whether an AI system is
+              ready for use.
             </p>
           </ArtifactSection>
 
           <ArtifactSection id="artifact-4-process" title="Process" icon={<ListChecks className="h-5 w-5" />}>
             <h4 className="font-semibold text-foreground">My Three-Scenario Decision Journey</h4>
-            <p className="text-sm">
-              Each card summarizes the challenge, my approach during the ChatGPT
-              interaction, and what I learned from the exercise.
-            </p>
             <ol className="grid gap-4 sm:grid-cols-2 pt-1">
               {artifact.scenarios.map((scenario, index) => {
                 const Icon = scenarioIcons[index];
@@ -100,7 +88,7 @@ export function DataChallengeArtifact() {
                       ))}
                     </dl>
                     <div className="mt-auto border-t border-border pt-3 text-sm">
-                      <p className="font-semibold text-foreground">What I Learned</p>
+                      <p className="font-semibold text-foreground">Key Tradeoff</p>
                       <p className="mt-1">{scenario.learned}</p>
                     </div>
                   </li>
@@ -115,18 +103,14 @@ export function DataChallengeArtifact() {
                   <p className="mb-2 text-xs font-semibold uppercase tracking-wider text-accent">Later takeaway · Validation</p>
                   <h4 id="artifact-4-insight-heading" className="font-semibold text-lg leading-snug text-foreground">High accuracy at one hospital doesn’t guarantee reliable performance at another.</h4>
                   <p className="mt-3 text-sm leading-relaxed">
-                    My recorded proposal was to investigate dataset differences when
-                    performance varied between hospitals. A validation-focused approach
-                    would compare data quality and distributions before selecting model
-                    changes, then validate whether a shared model remains suitable
-                    across the hospitals where it will be used.
+                    I proposed investigating dataset differences. Before changing
+                    a model, I would compare data quality and distributions, then
+                    validate whether a shared model suits each hospital.
                   </p>
                   <p className="mt-3 text-sm leading-relaxed">
-                    Federated learning still needs additional privacy protections and
-                    access controls. Governance should clarify who may train or use
-                    the model, for what purpose, and who is accountable. These are
-                    considerations for responsible deployment, rather than controls
-                    implemented or tested in this exercise.
+                    Federated learning alone does not guarantee privacy. Access
+                    controls and governance must define who trains or uses the
+                    model, for what purpose, and who is accountable.
                   </p>
                 </div>
               </div>
@@ -138,10 +122,8 @@ export function DataChallengeArtifact() {
               {artifact.tools.map((tool) => <Badge key={tool} variant="secondary">{tool}</Badge>)}
             </div>
             <p>
-              I entered the professor-provided prompt into ChatGPT, which guided me
-              through three interactive data challenge scenarios and generated a
-              personalized practice summary. I used Microsoft Word to document
-              the summary and my personal reflection.
+              I used ChatGPT for the interactive scenarios and practice summary,
+              and Microsoft Word to document the summary and my reflection.
             </p>
           </ArtifactSection>
 
@@ -149,19 +131,15 @@ export function DataChallengeArtifact() {
             <div>
               <h4 className="font-semibold text-foreground mb-1">Unique Value</h4>
               <p>
-                This artifact shows how I worked through three practical AI/ML
-                challenges, explained my decisions, and reconsidered them as new
-                concerns emerged. It highlights my reasoning about data quality,
-                fairness, and privacy rather than just selecting a technical solution.
+                My responses show how I weighed tradeoffs and changed my position
+                when new evidence challenged an initial decision.
               </p>
             </div>
             <div>
               <h4 className="font-semibold text-foreground mb-1">Relevance</h4>
               <p>
-                As a software engineer with a QA background, I know testing and
-                validation are important. This exercise helped me think beyond
-                overall accuracy and consider fairness, privacy, security, and
-                how AI decisions can affect real people.
+                This decision-making approach connects my QA background to
+                responsible deployment, validation, and continuous monitoring.
               </p>
             </div>
           </ArtifactSection>
@@ -180,6 +158,7 @@ export function DataChallengeArtifact() {
             </ul>
           </ArtifactSection>
 
+          <ArtifactLearning artifactNumber={4} />
           <ArtifactSection id="artifact-4-actual-artifact" title="The Actual Artifact" icon={<FileText className="h-5 w-5" />}>
             <div className="rounded-lg border border-border bg-secondary/30 p-5 sm:p-6">
               <div className="flex items-start gap-3">
