@@ -10,6 +10,8 @@ import About from "./pages/About";
 import Projects from "./pages/Projects";
 import AIMLPortfolio from "./pages/AIMLPortfolio";
 import NotFound from "./pages/NotFound";
+import Newsletter from "./pages/Newsletter";
+import NewsletterEdition from "./pages/NewsletterEdition";
 
 const queryClient = new QueryClient();
 
@@ -26,6 +28,8 @@ const App = () => (
               <Route path="/about" element={<About />} />
               <Route path="/projects" element={<Projects />} />
               <Route path="/ai-ml-portfolio" element={<AIMLPortfolio />} />
+              <Route path="/newsletter" element={<Newsletter />} />
+              <Route path="/newsletter/:editionId" element={<NewsletterEdition />} />
               {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
               <Route path="*" element={<NotFound />} />
             </Routes>

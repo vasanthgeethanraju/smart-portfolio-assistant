@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import { NavLink } from "./NavLink";
-import { MessageSquare, User, FolderGit2, Download, GraduationCap } from "lucide-react";
+import { MessageSquare, User, FolderGit2, Download, GraduationCap, Newspaper } from "lucide-react";
 import ThemeToggle from "./ThemeToggle";
 
 const Navigation = () => {
@@ -57,6 +57,16 @@ const Navigation = () => {
             >
               <GraduationCap className="w-4 h-4" />
               <span className="hidden lg:inline">AI/ML Portfolio</span>
+            </NavLink>
+
+            <NavLink
+              to="/newsletter"
+              aria-label="Newsletter"
+              className="flex items-center space-x-2 px-2 lg:px-4 py-2 rounded-lg text-foreground/70 hover:text-foreground hover:bg-secondary/50 transition-all duration-200"
+              activeClassName="bg-secondary text-foreground font-medium"
+            >
+              <Newspaper aria-hidden="true" className="w-4 h-4" />
+              <span className="hidden lg:inline">Newsletter</span>
             </NavLink>
 
             <a
